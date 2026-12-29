@@ -2,7 +2,7 @@
 
 一个用原生 HTML + CSS + JavaScript 写成的编辑器。整个软件就是一个 `.html` 文件，双击就能在浏览器里用，不需要装任何软件、不需要联网、不需要后端。
 
-也可以在线使用：https://4m0dwb03wbf20.doubao.link/app/app_17mfp9gkkyu。
+也可以在线使用：https://4m0dwb03wbf20.doubao.link/app/app_17mfp9gkkyu
 
 ![编辑器界面](docs/截图-编辑器.png)
 
