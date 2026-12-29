@@ -1,0 +1,11 @@
+# 文件指纹 (SHA-256)，生成时间 2026-12-29
+# 用途：配合某一次提交，证明该时间点的文件内容。校验方式 sha256sum -c checksums.sha256
+2fb98c6bdfe02f52315c9713c6c0863df0645482609cc6086d275148ab930e05  src/index.html
+7fa92b7d7ca14b94fa326814ffa36d374614c8242afdd86fff3b40e039f8809d  build.js
+c6ec9e661fa34c887fc1a64af7daea88577917994714b7f7b62509d43eff7552  dist/html-ppt.html
+2fb9147f70122cb731984c65af0fbd61a0f7b6bf40c2bbe056809441f9d7f1d2  src/fonts/alimama-fangyuan.woff2
+c59dc73d29daf142ef2431f455d21464172374aa750d793a79d608735db2d856  src/fonts/great-vibes.woff2
+22e4c0d250c79af83c691457eadab2fd5ee25681095581ce062824c020933bb5  src/fonts/pifang-zhanlang.woff2
+4bd9512ae080c7667e107449b48e8bb58d4ade6ccdf9df0bef86dcc7127837f4  src/fonts/zhuote-qingya.woff2
+d086c86e97a1dc483155b46247d438829b075c305d921ae2800e759d38f7f179  src/fonts/zhuote-yuedong.woff2
+3fabfe8e810b3c817406ecb26b69e94912b6e58b6b6cb55062d4a6f9bf77ab33  src/fonts/zhuote-ziyou.woff2

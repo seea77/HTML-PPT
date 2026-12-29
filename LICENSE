@@ -1,0 +1,38 @@
+版权所有 (c) 2026 三工  保留所有权利
+Copyright (c) 2026 三工  All Rights Reserved
+
+本许可适用于本仓库中的「演示文稿编辑器 · 单文件 HTML 课件工具」（下称"本软件"），包括源代码、文档、界面设计与其中的文字说明。
+
+一、你可以做的事
+
+1. 下载、打开、在本机或自己的课堂上使用本软件。
+2. 用本软件制作课件，并把做出来的课件用于教学、公开分享或商业授课。
+3. 把本软件的原始文件原样转发给其他人，转发时保留本许可与作者署名。
+4. 阅读源代码，用于学习、教学或在自己的项目中参考其中的思路与写法。
+
+二、你需要先取得书面授权才能做的事
+
+1. 修改本软件后对外分发修改版，或把修改版放到公开仓库、应用商店、网盘等位置供他人下载。
+2. 去除、隐藏或篡改界面上的作者署名、版权声明、许可文件。
+3. 把本软件或其修改版用于商业销售、付费课程附赠、代做服务打包出售等营利行为。
+4. 以本软件为基础发布自己的"原创"版本。
+
+三、免责
+
+本软件按"现状"提供，不附带任何明示或暗示的担保。使用本软件造成的课件丢失、排版异常或其他损失，作者不承担责任。重要课件请自行多存一份。
+
+四、侵权处理
+
+发现未授权的分发、去除署名或商业使用，作者保留追究责任的权利，并可要求停止使用、公开说明与赔偿损失。
+
+五、授权联系
+
+需要授权、合作或发现侵权行为，请通过仓库 Issues 或作者邮箱联系。作者姓名与联系方式以仓库提交记录和本文件为准。
+
+---
+
+This is a source-available proprietary license, not an open source license.
+
+You may use, read and share the unmodified software, and you may use it to create your own courseware. You may not redistribute modified versions, remove the attribution, or sell the software or derivative works without prior written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
